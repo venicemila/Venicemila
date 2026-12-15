@@ -704,6 +704,58 @@ a.button {
 .story-section::after {
     background: #D0DCCB;
 }
+        
+/* =====================================
+   VENICE MILA - HERO TEXT CONTRAST
+   ===================================== */
+
+/* Keep the original forest image, but
+   reduce the dark overlay */
+.hero {
+    background-image:
+        linear-gradient(
+            rgba(10, 22, 23, 0.12),
+            rgba(10, 22, 23, 0.25)
+        ),
+        url('/Venicemila/images/portada-fondo.png') !important;
+        
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Main title */
+.hero h1 {
+    color: #F4F0DF !important;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* Author and subtitle */
+.hero .author,
+.hero .subtitle {
+    color: #F4F0DF !important;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+}
+
+/* Description */
+.hero .tagline {
+    color: #F1EBDD !important;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+}
+
+/* Main button */
+.hero .button {
+    color: #FFF9EB !important;
+    border: 1.5px solid #E8DFC9 !important;
+    background: rgba(15, 30, 32, 0.35);
+}
+
+/* Discover */
+.hero .scroll {
+    color: #F4F0DF !important;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+}
+
 
     </style>
 </head>
